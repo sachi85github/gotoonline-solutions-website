@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | GoToOnline Solutions</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">GoToOnline <span>Solutions</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="section-title">Get in Touch</h1>
+    <p class="section-subtitle">Ready to build your mobile or web app? Reach out directly or send us your project details below.</p>
+
+    <div class="contact-layout">
+      <form action="mailto:inglesachin123@rediffmail.com" method="POST" enctype="text/plain">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required />
+
+        <label for="email">Work Email</label>
+        <input type="email" id="email" name="email" placeholder="you@company.com" required />
+
+        <label for="service">Project Type</label>
+        <select id="service" name="service">
+          <option value="mobile">Mobile App Development (iOS / Android)</option>
+          <option value="web">Web Application Development</option>
+          <option value="both">Both Mobile &amp; Web App</option>
+          <option value="uiux">UI/UX Design &amp; Prototyping</option>
+        </select>
+
+        <label for="message">Project Details</label>
+        <textarea id="message" name="message" rows="5" placeholder="Describe your app idea, timeline, or goals..." required></textarea>
+
+        <button type="submit" class="btn btn-primary">Request a Free Quote</button>
+      </form>
+
+      <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+        <div class="card">
+          <span class="tag">Call or WhatsApp</span>
+          <h3>Contact Number</h3>
+          <p><a class="contact-link" href="tel:+917709583602">7709583602</a></p>
+        </div>
+        <div class="card">
+          <span class="tag">Email Support</span>
+          <h3>Email Address</h3>
+          <p><a class="contact-link" href="mailto:inglesachin123@rediffmail.com">inglesachin123@rediffmail.com</a></p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 GoToOnline Solutions | Phone: <a href="tel:+917709583602">7709583602</a> | Email: <a href="mailto:inglesachin123@rediffmail.com">inglesachin123@rediffmail.com</a></p>
+  </footer>
+</body>
+</html>
